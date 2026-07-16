@@ -5,7 +5,6 @@ public class App {
     public static void main(String[] args) {
         printPyramid(20);
          System.out.println("11111");
-         System.out.println("11111");
         }
     
      
