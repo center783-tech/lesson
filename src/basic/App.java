@@ -4,7 +4,7 @@ public class App {
     // 主方法：讀取使用者輸入的行數，並印出對應的數字金字塔
     public static void main(String[] args) {
         printPyramid(20);
-         System.out.println("11111");
+         System.out.println("111");
         }
     
      
