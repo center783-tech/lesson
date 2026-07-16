@@ -11,7 +11,7 @@ public class App2 {
                  else
                   System.out.print( c + "x" + j + "=" + (c * j) + "\t");
                }
-              System.out.println(" ");
+              System.out.println("  ");
          }
     }
 }
